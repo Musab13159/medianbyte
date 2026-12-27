@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /backend/
-Disallow: /database/
-Sitemap: https://median.nl/sitemap.xml
